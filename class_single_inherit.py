@@ -4,13 +4,13 @@ Bank_Name = {
     't3': 'Central Bank'
 }
 
-bank_dict = {
-        'Customer_name': 'Akash', 
-        'Account_number': 234, 
-        'Balance' : 1000,
-        'Acc_open_date' : '12/9/2024',
-        'Acc_type' : 'Saving'
-        }
+# bank_dict = {
+#         'Customer_name': 'Akash', 
+#         'Account_number': 234, 
+#         'Balance' : 1000,
+#         'Acc_open_date' : '12/9/2024',
+#         'Acc_type' : 'Saving'
+#         }
 
 class Bank:
     def __init__(self,bankname,branchnum):
@@ -25,6 +25,7 @@ class Bank:
             print(f"The {Bank_Name.get('t2')} bank has 2 branch")
         elif self.BankName == Bank_Name.get('t3'):
             print(f"The {Bank_Name.get('t3')} bank has 1 branch")
+
 
 
 class National(Bank):
