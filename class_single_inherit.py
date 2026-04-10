@@ -41,3 +41,9 @@ class National(Bank):
 bk1 = National('SBI')
 bk1.BankDetails()
 #print(bk1)
+
+
+
+
+
+
